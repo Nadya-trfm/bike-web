@@ -60,6 +60,7 @@ body {
   color: #1f1f1f;
   text-decoration: none;
   font-size: 25px;
+  font-size: clamp(14px, 1.15vw, 25px);
   font-weight: 700;
   line-height: 1;
 }
@@ -78,8 +79,8 @@ body {
 .header-phone__link {
   color: #1f1f1f;
   text-decoration: none;
-  font-size: clamp(14px, 1.15vw, 25px);
-  font-weight: 700;
+  font-size: 14px;
+  font-weight: 500;
   white-space: nowrap;
 }
 
@@ -231,7 +232,8 @@ body {
 }
 
 .logo {
-  width: 136px;
+  width: 50px;
+  border-radius: 50px;
 }
 
 .burger-menu {
@@ -249,6 +251,7 @@ body {
 
 .burger-menu__icon {
   position: relative;
+  right: 10px;
   width: 24px;
   height: 2px;
   background: #1f1f1f;
@@ -279,8 +282,8 @@ body {
   left: 0;
   right: 0;
   background: #fff;
-  border-radius: 0 0 20px 20px;
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
+  border-radius: 20px;
+  box-shadow: 0 8px 8px rgba(0, 0, 0, 0.18);
   padding: 16px 0;
   z-index: 10;
 }
@@ -300,21 +303,17 @@ body {
 }
 
 @media (min-width: 1024px) {
-  .logo {
-    width: 120px;
-  }
+
 }
 
 @media (min-width: 1280px) {
-  .logo {
-    width: 150px;
-  }
+ 
 }
 
 .header-phone,
 .top-nav a,
 .city-trigger {
-  font-size: clamp(14px, 1.15vw, 25px);
+  font-size: 14px;
 }
 
 .city-modal-head h3 {
@@ -362,7 +361,7 @@ h3 {
   color: #1f1f1f;
   border: 0;
   border-radius: 999px;
-  background: #c6ff47;
+  background: #0C87F2;
   padding: 11px 14px;
   font-weight: 800;
   font-size: 15px;
@@ -441,7 +440,7 @@ h3 {
 
 .product-card img {
   width: 100%;
-  height: 160px;
+  height: 300px;
   object-fit: cover;
   border-radius: 8px;
   background: #f8f8f8;
@@ -479,12 +478,12 @@ h3 {
 
 .accessory-card p {
   margin: 0;
-  color: #ff7300;
+  color: #0597F2;
   font-weight: 700;
 }
 
 .insurance-banner {
-  background: linear-gradient(180deg, #fff 0%, #f7fef0 100%);
+  background: linear-gradient(180deg, #fff 0%, #0597F2 250%);
 }
 
 .insurance-banner p {
@@ -595,7 +594,7 @@ h3 {
   width: min(1240px, 100%);
   margin: 0 auto 14px;
   border-radius: 18px;
-  background: #111;
+  background: #0D0D0D;
   color: #fff;
   padding: 18px 16px 22px;
   display: flex;
@@ -610,7 +609,7 @@ h3 {
 }
 
 .footer-logo {
-  width: 150px;
+  width: 100px;
 }
 
 .payment {
@@ -657,7 +656,7 @@ h3 {
   }
 
   .top-header {
-    justify-content: space-around;
+    justify-content: space-between;
     gap: 10px;
     padding: 10px;
     min-height: 54px;
@@ -665,9 +664,6 @@ h3 {
     font-size: 14px;
   }
 
-  .logo {
-    width: 92px;
-  }
 
   .city-trigger {
     font-size: 12px;
@@ -772,91 +768,4 @@ h3 {
     display: inline-flex;
   }
 }
-/* 
-.mobile-menu {
-  transform-origin: center center;
-  background-color: #f8f8f8;
-  
-    color:  #1f1f1f;
-    font-size: 14px;
-    font-family: 'Montserrat',Arial,sans-serif, Arial;
-    line-height: 1.55;
-    font-weight: 600;
-    border-radius: 30px 30px 30px 30px;
-    background-position: center center;
-    --t396-speedhover: 0.2s;
-    transition: background-color 0.2s ease-in-out, color var(0.2s, 0s) ease-in-out, border-color var(0.2s, 0s)ease-in-out, box-shadow  0.2s ease-in-out;
-    --t396-bgcolor-color: #f8f8f8;
-    --t396-bgcolor-image: none;
-    --t396-bgcolor-hover-color: #c6ff47;
-    --t396-bgcolor-hover-image: none;
-    background-color: #f8f8f8;
-    -webkit-box-pack: center;
-    -ms-flex-pack: center;
-    justify-content: center;
-    display: flex;
-    box-sizing: border-box;
-    width: 100%;
-    height: 100%;
-    flex-direction: row;
-    justify-content: center;
-    align-items: center;
-    overflow: hidden;
-}
-
-.mobile-menu__button-content {
-  display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: center;
-    flex: 0 1 auto;
-    min-width: 0;
-   column-gap: 0px;
-    padding: 0px 0px 0px 0px;
-
-}
-
-.mobile-menu__button-icon {
-  position: relative;
-    width: 16px;
-    height: 16px;
-    order: -1;
-    --icon: url(https://static.tildacdn.com/tild6431-3734-4331-b865-326366633939/Icon_burger.svg);
-    flex: 0 0 auto;
-}
-
-
-.mobile-menu__button-icon::before {
- position: absolute;
-    top: 0;
-    left: 0;
-    display: block;
-    width: 100%;
-    height: 100%;
-    background-image: url(https://static.tildacdn.com/tild6431-3734-4331-b865-326366633939/Icon_burger.svg);
-    background-position: center;
-    background-size: contain;
-    background-repeat: no-repeat;
-    content: '';
-    transition: opacity 0.2scubic-bezier(.25,1,.5,1), visibility 0.2scubic-bezier(.25,1,.5,1), color 0sease-in-out;
-}
-
-
-.mobile-menu__button-icon::after {
-position: absolute;
-    opacity: 0;
-    visibility: hidden;
-    top: 0;
-    left: 0;
-    display: block;
-    width: 100%;
-    height: 100%;
-    background-image: none;
-    background-position: center;
-    background-size: contain;
-    background-repeat: no-repeat;
-    content: '';
-    transition: opacity 0.2scubic-bezier(.45,0,.55,1), visibility 0.2scubic-bezier(.45,0,.55,1), color 0sease-in-out;
-} */
-
 

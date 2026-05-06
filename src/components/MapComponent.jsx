@@ -1,4 +1,4 @@
-import mapLine from "../../media/Moskwa_Metro_Line_D3.svg";
+import mapLine from "../../media/map_moscow.png";
 import locationIcon from "../../media/_Location.svg";
 import { pickupLocations } from "../data/siteData";
 

@@ -1,4 +1,4 @@
-import logo from "../../media/Sk.svg";
+import logo from "../../media/logo.jpg";
 
 
 export function Footer() {

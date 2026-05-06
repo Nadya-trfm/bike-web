@@ -6,7 +6,6 @@ import { RentalSection } from "./components/RentalSection";
 import { AccessoriesSection } from "./components/AccessoriesSection";
 import { InsuranceBanner } from "./components/InsuranceBanner";
 import { ServicesSection } from "./components/ServicesSection";
-import { PromoBanner } from "./components/PromoBanner";
 import { PickupLocationsSection } from "./components/PickupLocationsSection";
 import { FAQSection } from "./components/FAQSection";
 import { Footer } from "./components/Footer";
@@ -23,7 +22,6 @@ export default function App() {
         <AccessoriesSection />
         <InsuranceBanner />
         <ServicesSection />
-        <PromoBanner />
         <PickupLocationsSection />
         <FAQSection />
       </main>
