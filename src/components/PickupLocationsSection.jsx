@@ -72,39 +72,41 @@ function MapView({ locations, activeId, onSelect }) {
 
   return (
     <div className="pickup-map">
-      <img
-        src={mapImage}
-        alt="Схема метро Москвы с пунктами выдачи"
-        className={`pickup-map__image${
-          activeId ? " pickup-map__image--fade" : ""
-        }`}
-      />
+      <div className="pickup-map__inner">
+        <img
+          src={mapImage}
+          alt="Схема метро Москвы с пунктами выдачи"
+          className={`pickup-map__image${
+            activeId ? " pickup-map__image--fade" : ""
+          }`}
+        />
 
-      <div className="pickup-map__markers">
-        {locations.map((loc) => {
-          const pos = markerPositions[loc.id] || { top: "50%", left: "50%" };
-          const isActive = loc.id === activeId;
+        <div className="pickup-map__markers">
+          {locations.map((loc) => {
+            const pos = markerPositions[loc.id] || { top: "50%", left: "50%" };
+            const isActive = loc.id === activeId;
 
-          return (
-            <div
-              key={loc.id}
-              className={`pickup-map__marker${
-                isActive ? " pickup-map__marker--active" : ""
-              }`}
-              style={{ top: pos.top, left: pos.left }}
-              onClick={() => onSelect(loc.id)}
-              role="button"
-              tabIndex={0}
-              onKeyDown={(e) => e.key === "Enter" && onSelect(loc.id)}
-            >
+            return (
               <div
-                className="pickup-map__marker-dot"
-                style={{ background: loc.metroColor }}
-              />
-              <span className="pickup-map__marker-label">{loc.station}</span>
-            </div>
-          );
-        })}
+                key={loc.id}
+                className={`pickup-map__marker${
+                  isActive ? " pickup-map__marker--active" : ""
+                }`}
+                style={{ top: pos.top, left: pos.left }}
+                onClick={() => onSelect(loc.id)}
+                role="button"
+                tabIndex={0}
+                onKeyDown={(e) => e.key === "Enter" && onSelect(loc.id)}
+              >
+                <div
+                  className="pickup-map__marker-dot"
+                  style={{ background: loc.metroColor }}
+                />
+                <span className="pickup-map__marker-label">{loc.station}</span>
+              </div>
+            );
+          })}
+        </div>
       </div>
 
       <div className="pickup-map__legend">

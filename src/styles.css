@@ -767,5 +767,8 @@ h3 {
   .wa {
     display: inline-flex;
   }
+  .pickup-map__legend {
+    position: relative;
+  }
 }
 
